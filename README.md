@@ -12,37 +12,58 @@ Traditional inventory management approaches often depend on historical records a
 
 # KEY FEATURES
 1. AI-Powered Demand Forecasting
+
 . Uses a Random Forest Regression model.
+
 . Predicts medicine demand for the upcoming 7 days.
+
 . Uses historical medicine sales and engineered features.
+
 . Helps anticipate future inventory requirements.
 
 2. Smart Inventory Management
+
 . Monitors available medicine stock.
+
 . Identifies high-risk, medium-risk and safe inventory levels.
+
 . Calculates suggested reorder quantities.
 . Supports better inventory planning.
 
 3. Intelligent Stock Alerts
+
 . Identifies medicines at potential risk of shortage.
+
 . Highlights inventory requiring attention.
+
 . Helps users take proactive procurement decisions.
 
 4. Price Analysis
+
 . Provides medicine price information for procurement analysis.
+
 . Supports comparison of medicine costs.
+
 . Helps identify potential cost optimization opportunities.
 
 5. Economic impact Analysis
+
 . Estimates current inventory value.
+
 . Calculates estimated reorder costs.
+
 . Identifies excess inventory value.
+
 . Provides illustrative potential savings estimates.
 
 6. Interactive Dashboard
+
 . Displays important inventory KPIs.
+
 . Visualizes medicine demand forecasts.
+
 . Provides searchable medicine inventory.
+
 . Presents stock alerts and financial insights in one interface.
 
 # Technology Stack
@@ -60,21 +81,33 @@ MedDemand AI uses a Random Forest Regression algorithm to estimate future medici
 Input Features
 
 . Medicine name
+
 . Month
+
 . Day of the week
+
 . Medicine price
+
 . Previous day's sales 
+
 . Sales from seven days earlier 
+
 . Seven-day rolling average sales
 
 Prediction Process
 
 . Historical medicine sales data is collected.
+
 . Data is cleaned and prepared using Pandas.
+
 .  Time-based features and lag features are generated.
+
 . A Random Forest Regression model is trained using Scikit-learn.
+
 . The trained model is saved using Joblib.
+
 . Flask loads the trained model and generates future demand predictions.
+
 . Forecast results are used to support inventory and procurement recommendations.
 
 # Installation and Setup
@@ -96,10 +129,15 @@ Step 7: Open the Dashboard
 MedDemand AI aims to:
 
 . Improve medicine demand planning.
+
 . Identify potential stock shortages earlier.
+
 . Reduce unnecessary overstocking.
+
 . Support more informed procurement decisions.
+
 . Improve inventory visibility.
+
 . Help optimize healthcare inventory expenditure.
 
 # Real-World Impact
@@ -109,9 +147,13 @@ By helping pharmacies and hospitals anticipate demand and monitor inventory risk
 # Future Enhancements
 
 . Real-time pharmacy inventory integration.
+
 . Live supplier price comparison.
+
 . Medicine expiry and batch tracking.
+
 . Advanced forecasting models such as XGBoost and LSTM.
+
 . Automated procurement notifications.
 
 . Multi-pharmacy inventory management.
